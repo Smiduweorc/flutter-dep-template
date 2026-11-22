@@ -1,7 +1,7 @@
 name: flutter_lib_template
 description: Flutter package template with tests, lints, CI and a changelog driven by conventional commits.
 version: 0.0.0
-repository: https://github.com/grMLEqomlkkU5Eeinz4brIrOVCUCkJuN/flutter-lib-template
+repository: https://github.com/grmlqSOTFTtk/flutter-lib-template
 
 # The floors are the versions CI tests against (the "minimum" matrix entry in
 # .github/workflows/ci.yml). Raise both together.
